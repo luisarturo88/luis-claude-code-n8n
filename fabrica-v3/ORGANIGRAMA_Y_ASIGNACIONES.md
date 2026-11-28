@@ -1,5 +1,8 @@
 # Organigrama y asignaciones · Fábrica V3
 
+> **Actualización 2026-11-28 (manda sobre el resto del documento).** (1) Se instaló el catálogo COMPLETO (≈300 agentes) en `.claude/agents/`: ya no hay agentes en "reserva" ni un tope de 47; el CEO decide cuántos movilizar. (2) La política de aprobaciones vigente está en `POLITICA_DE_APROBACIONES.md`: el dueño solo aprueba nichos y crea el blog en Blogger; publicar en blogs aprobados y el resto es autónomo. Donde este documento y las fichas digan que algo "requiere aprobación del dueño", rige esa política.
+
+
 Fecha: 2026-11-27. Autor: CEO de la Fábrica (agente `ceo-fabrica-blogs`). Destinatario: Luis Arturo García (dueño).
 Todo lo que se le informa al dueño va en español, aunque el blog esté en otro idioma. Este documento no modifica n8n, Google Sheets ni ningún sistema externo; solo define cómo se trabaja.
 
